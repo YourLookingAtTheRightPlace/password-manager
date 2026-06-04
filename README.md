@@ -13,4 +13,4 @@ pip install customtkinter cryptography
 
 ## Usage
 Run main.py. Your passwords are stored encrypted in password.json.
-The encryption key is stored in key.env — never share or upload this file.
+The encryption key is stored in key.env — never share or upload this file.
